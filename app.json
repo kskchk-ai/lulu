@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "ルルに英語を教えて",
+    "slug": "sayback-kids-lulu",
+    "scheme": "luluenglish",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.saybackkids.luluenglish",
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F8EACD",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-dev-client",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "ルルにえいごをおしえるために、マイクをつかいます。",
+          "speechRecognitionPermission": "はなしたえいごをことばにして、ルルがれんしゅうできるようにします。"
+        }
+      ],
+      "expo-audio"
+    ]
+  }
+}
